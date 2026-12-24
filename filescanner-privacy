@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FileScanner</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #2dd4bf;
+        --accent-soft: #0f2926;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 18px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; line-height: 1.25; }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 { margin-top: 28px; margin-bottom: 10px; font-size: 1.2rem; color: var(--text); }
+    p { margin: 0 0 12px; color: var(--muted); }
+    ul { margin: 0 0 14px; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <span class="badge">FileScanner Android App</span>
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <strong>Effective Date:</strong> December 24, 2026 &nbsp;&bull;&nbsp;
+        <strong>Package ID:</strong> <code>com.filescanner.app</code> &nbsp;&bull;&nbsp;
+        <strong>Contact:</strong> <a href="mailto:rparvez2016@gmail.com">rparvez2016@gmail.com</a>
+      </div>
+
+      <p>
+        FileScanner ("we", "our", or "the app") respects your privacy. This Privacy Policy explains how
+        FileScanner handles your documents, device permissions, local storage, and third-party services.
+      </p>
+
+      <h2>1. On-Device Document Processing (No Document Uploads)</h2>
+      <ul>
+        <li><strong>100% Local Processing:</strong> Document scanning, edge detection, perspective crop, image enhancement, ID card sheet formatting, handwritten signatures, PDF annotation, OCR text extraction, and all PDF tools (merge, split, compress, rotate, reorder, delete pages, watermark, page numbers, password lock/unlock, image conversion, and image extraction) run entirely on your device.</li>
+        <li><strong>No Accounts &amp; No Cloud Servers:</strong> FileScanner does not require registration or sign-in, and we do not upload, store, access, or sell your scanned documents, PDFs, photos, extracted text, or signatures on external servers.</li>
+        <li><strong>Private Local Storage:</strong> Your documents, folders, signatures, and preferences stay in the app's private storage on your device. Copies are written to your Gallery or a custom folder only when you explicitly choose to export or set a custom save location.</li>
+      </ul>
+
+      <h2>2. Permissions We Use and Why</h2>
+      <ul>
+        <li><strong>Camera (<code>CAMERA</code>):</strong> Used solely when you scan documents or ID cards. Camera frames are processed locally and are never uploaded.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used only for optional haptic feedback while scanning (can be turned off in Settings).</li>
+        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used solely to load and display advertisements via Google AdMob. FileScanner never transmits your documents over the internet.</li>
+        <li><strong>No Broad Storage Permissions:</strong> FileScanner uses Android's built-in Photo Picker and Storage Access Framework (SAF), accessing only the specific images, PDFs, or folders you manually select.</li>
+      </ul>
+
+      <h2>3. Third-Party Services</h2>
+      <p>
+        <strong>Google AdMob (Advertising):</strong> FileScanner displays banner and interstitial ads using Google AdMob.
+        Google AdMob may automatically collect device identifiers (such as the Android Advertising ID), IP address,
+        approximate location, diagnostics, and ad interaction data in accordance with Google's privacy policies:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a></li>
+      </ul>
+      <p>
+        You can reset or opt out of personalized ads at any time in your Android device settings
+        (<strong>Settings &rarr; Google &rarr; Ads</strong>).
+      </p>
+      <p>
+        <strong>Google ML Kit (On-Device Text Recognition):</strong> FileScanner uses Google ML Kit's on-device text
+        recognition SDK to extract text locally on your phone without uploading your document images to our servers.
+      </p>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li>You have full control over all documents, folders, and signatures stored on your device.</li>
+        <li>Deleting items from Trash inside the app or uninstalling FileScanner permanently removes the app's locally stored files.</li>
+        <li>Files you manually exported to your Gallery or a custom folder remain in those locations until you delete them yourself.</li>
+      </ul>
+
+      <h2>5. Security</h2>
+      <p>
+        Because your files stay on your device unless you choose to share or export them, they are protected by
+        your Android device's system security. You can also encrypt PDFs with a password directly inside FileScanner
+        before sharing.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        FileScanner is a general-audience productivity app and is not directed to children under 13 (or the minimum
+        age required by local law). We do not knowingly collect personal information from children.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically. Any changes will be published on this page with an updated
+        effective date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us at
+        <a href="mailto:rparvez2016@gmail.com">rparvez2016@gmail.com</a>.
+      </p>
+
+      <div class="footer">
+        &copy; 2026 FileScanner. All rights reserved.
+      </div>
+    </article>
+  </main>
+</body>
+</html>
